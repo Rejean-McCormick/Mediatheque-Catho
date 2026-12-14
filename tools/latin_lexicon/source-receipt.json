@@ -1,0 +1,12 @@
+{
+  "gf_files": {
+    "DictLat.gf": "ec75840482f333f1077b4b0fdb26c547f4fe5043bb97deabb14a36a80e7348f0",
+    "DictLatAbs.gf": "6e89aa56090d09f8b10469f9cb1b3480804754172f362db6e5858b5c3d87f6f0",
+    "ParadigmsLat.gf": "cc3a4f32ec8a47b8b4440af7988bcee577ab103a5fe31624d53993884977d347",
+    "MorphoLat.gf": "a6b9f2190938eea26297b9b1dc5a7c0534f9a95b1cabc63a293114201f6aa8c0",
+    "ResLat.gf": "b12fa96b0ae2af7e68f5145d0cf566768ac687514097eb0881b09adf0d2972ba",
+    "IrregLat.gf": "7e2bf66cb329857249648c5c5db3e608f00bfcb2caf4a7884f8f730cb9831038",
+    "LexiconLat.gf": "22f226df6f5f6e14505a0f53b78ef39c57eb020001337dec6d44599c4183a796"
+  },
+  "vocabulary_sha256": "46ad51d0d5ddd04fd866e4d015c8cbf26a4b9950116102fe3acdf06a14a1e529"
+}

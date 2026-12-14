@@ -1,0 +1,221 @@
+﻿theme_id;notion_id;expression;origin
+T01.06;;causa prima;editorial_phrase_candidate
+T01.06;;causae primae;editorial_phrase_candidate
+T01.06;;causa efficiens;editorial_phrase_candidate
+T01.06;;causae efficientis;editorial_phrase_candidate
+T01.07;;ordo naturae;editorial_phrase_candidate
+T01.07;;ordinis naturae;editorial_phrase_candidate
+T02.06;;cura creationis;editorial_phrase_candidate
+T02.06;;custodia creationis;editorial_phrase_candidate
+T05.05;;dignitas humana;editorial_phrase_candidate
+T05.05;;dignitatis humanae;editorial_phrase_candidate
+T05.07;;vita interior;editorial_phrase_candidate
+T05.07;;vitae interioris;editorial_phrase_candidate
+T05.07;;homo interior;editorial_phrase_candidate
+T05.07;;hominis interioris;editorial_phrase_candidate
+T08.01;;liberum arbitrium;editorial_phrase_candidate
+T08.01;;liberi arbitrii;editorial_phrase_candidate
+T08.01;;libero arbitrio;editorial_phrase_candidate
+T08.01;;arbitrium liberum;editorial_phrase_candidate
+T08.05;;bonum morale;editorial_phrase_candidate
+T08.05;;bona opera;editorial_phrase_candidate
+T08.05;;opera bona;editorial_phrase_candidate
+T08.05;;bonorum operum;editorial_phrase_candidate
+T08.06;;malum morale;editorial_phrase_candidate
+T08.06;;mala opera;editorial_phrase_candidate
+T08.06;;opera mala;editorial_phrase_candidate
+T10.08;;bona communia;editorial_phrase_candidate
+T10.08;;distributio bonorum;editorial_phrase_candidate
+T11.04;;lex naturalis;editorial_phrase_candidate
+T11.04;;legis naturalis;editorial_phrase_candidate
+T11.04;;ius naturale;editorial_phrase_candidate
+T11.04;;iuris naturalis;editorial_phrase_candidate
+T11.05;;iustitia distributiva;editorial_phrase_candidate
+T11.05;;iustitia commutativa;editorial_phrase_candidate
+T11.07;;bellum iustum;editorial_phrase_candidate
+T11.07;;iusti belli;editorial_phrase_candidate
+T13.01;;deus omnipotens;editorial_phrase_candidate
+T13.01;;dei omnipotentis;editorial_phrase_candidate
+T13.01;;deus pater;editorial_phrase_candidate
+T13.01;;dei patris;editorial_phrase_candidate
+T13.04;;creatio ex nihilo;editorial_phrase_candidate
+T13.04;;creatio mundi;editorial_phrase_candidate
+T13.04;;creatio caeli et terrae;editorial_phrase_candidate
+T13.05;;providentia divina;editorial_phrase_candidate
+T13.05;;divina providentia;editorial_phrase_candidate
+T13.05;;providentiae divinae;editorial_phrase_candidate
+T14.01;;fides catholica;editorial_phrase_candidate
+T14.01;;fidei catholicae;editorial_phrase_candidate
+T14.01;;fides christiana;editorial_phrase_candidate
+T14.01;;fides in deum;editorial_phrase_candidate
+T14.04;;sacra scriptura;editorial_phrase_candidate
+T14.04;;scriptura sacra;editorial_phrase_candidate
+T14.04;;sacrae scripturae;editorial_phrase_candidate
+T14.04;;vetus testamentum;editorial_phrase_candidate
+T14.04;;novum testamentum;editorial_phrase_candidate
+T15.03;;cultus divinus;editorial_phrase_candidate
+T15.03;;officium divinum;editorial_phrase_candidate
+T15.07;;ieiunium et abstinentia;editorial_phrase_candidate
+T15.08;;unio mystica;editorial_phrase_candidate
+T15.08;;unionis mysticae;editorial_phrase_candidate
+T15.08;;unio cum deo;editorial_phrase_candidate
+T16.01;;finis ultimus;editorial_phrase_candidate
+T16.01;;ultimus finis;editorial_phrase_candidate
+T16.01;;finis vitae;editorial_phrase_candidate
+T16.03;;spes in deo;editorial_phrase_candidate
+T16.03;;spes salutis;editorial_phrase_candidate
+T16.04;;visio beatifica;editorial_phrase_candidate
+T16.04;;vita beata;editorial_phrase_candidate
+T16.05;;remissio peccatorum;editorial_phrase_candidate
+T16.05;;remissionis peccatorum;editorial_phrase_candidate
+T16.06;;conversio cordis;editorial_phrase_candidate
+T16.06;;renovatio mentis;editorial_phrase_candidate
+T16.07;;salus animarum;editorial_phrase_candidate
+T16.07;;salus aeterna;editorial_phrase_candidate
+T16.08;;vita aeterna;editorial_phrase_candidate
+T16.08;;resurrectio mortuorum;editorial_phrase_candidate
+T16.08;;resurrectio carnis;editorial_phrase_candidate
+T13.01;;dei;editorial_irregular_candidate
+T13.01;;deo;editorial_irregular_candidate
+T13.01;;deum;editorial_irregular_candidate
+T13.01;;deus;editorial_irregular_candidate
+T13.01;;dii;editorial_irregular_candidate
+T13.01;;diis;editorial_irregular_candidate
+T13.01;;deorum;editorial_irregular_candidate
+T13.01;;deos;editorial_irregular_candidate
+T13.01;;deis;editorial_irregular_candidate
+T14.05;immaculate-conception;immaculata conceptio;editorial_phrase_candidate
+T14.05;immaculate-conception;conceptio immaculata;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculatae conceptionis;editorial_phrase_candidate
+T14.05;immaculate-conception;conceptionis immaculatae;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculatam conceptionem;editorial_phrase_candidate
+T14.05;immaculate-conception;conceptionem immaculatam;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculatae conceptioni;editorial_phrase_candidate
+T14.05;immaculate-conception;conceptioni immaculatae;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculata conceptione;editorial_phrase_candidate
+T14.05;immaculate-conception;conceptione immaculata;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculata conceptio beatae virginis;editorial_phrase_candidate
+T14.05;immaculate-conception;immaculata conceptio mariae;editorial_phrase_candidate
+T14.05;virgin-mary;virgo maria;editorial_phrase_candidate
+T14.05;virgin-mary;maria virgo;editorial_phrase_candidate
+T14.05;virgin-mary;beata virgo maria;editorial_phrase_candidate
+T14.05;virgin-mary;beatae virginis mariae;editorial_phrase_candidate
+T14.05;virgin-mary;virginem mariam;editorial_phrase_candidate
+T14.05;virgin-mary;virginis mariae;editorial_phrase_candidate
+T14.05;virgin-mary;virgine maria;editorial_phrase_candidate
+T14.05;virginal-conception;conceptio virginalis christi;editorial_phrase_candidate
+T14.05;virginal-conception;conceptio virginalis iesu;editorial_phrase_candidate
+T14.05;virginal-conception;iesus conceptus de spiritu sancto;editorial_phrase_candidate
+T14.05;perpetual-virginity;semper virgo maria;editorial_phrase_candidate
+T14.05;perpetual-virginity;maria semper virgo;editorial_phrase_candidate
+T14.05;perpetual-virginity;perpetua virginitas mariae;editorial_phrase_candidate
+T14.05;perpetual-virginity;virginitas perpetua mariae;editorial_phrase_candidate
+T14.05;perpetual-virginity;ante partum in partu et post partum;editorial_phrase_candidate
+T16.08;assumption;assumptio beatae mariae;editorial_phrase_candidate
+T16.08;assumption;assumptio beatae virginis;editorial_phrase_candidate
+T16.08;assumption;assumptio virginis mariae;editorial_phrase_candidate
+T16.08;assumption;assumptionis beatae virginis;editorial_phrase_candidate
+T16.08;assumption;assumptione beatae virginis;editorial_phrase_candidate
+T14.05;mother-of-god;mater dei;editorial_phrase_candidate
+T14.05;mother-of-god;matris dei;editorial_phrase_candidate
+T14.05;mother-of-god;matrem dei;editorial_phrase_candidate
+T14.05;mother-of-god;matre dei;editorial_phrase_candidate
+T14.05;mother-of-god;dei genitrix;editorial_phrase_candidate
+T14.05;mother-of-god;dei genetricis;editorial_phrase_candidate
+T14.05;mother-of-god;dei genetrix;editorial_phrase_candidate
+T14.05;mother-of-god;dei genitricem;editorial_phrase_candidate
+T14.05;mother-of-god;dei genitrice;editorial_phrase_candidate
+T13.01;trinity;sancta trinitas;editorial_phrase_candidate
+T13.01;trinity;sanctae trinitatis;editorial_phrase_candidate
+T13.01;trinity;sanctam trinitatem;editorial_phrase_candidate
+T13.01;trinity;sancta trinitate;editorial_phrase_candidate
+T13.01;trinity;trinitas sancta;editorial_phrase_candidate
+T13.01;trinity;trinitatis sanctae;editorial_phrase_candidate
+T13.01;trinity;sanctissima trinitas;editorial_phrase_candidate
+T13.01;trinity;tres personae divinae;editorial_phrase_candidate
+T13.01;trinity;tres divinae personae;editorial_phrase_candidate
+T14.05;incarnation;incarnatio verbi;editorial_phrase_candidate
+T14.05;incarnation;incarnationis verbi;editorial_phrase_candidate
+T14.05;incarnation;incarnationem verbi;editorial_phrase_candidate
+T14.05;incarnation;incarnatione verbi;editorial_phrase_candidate
+T14.05;incarnation;verbum caro factum est;editorial_phrase_candidate
+T14.05;incarnation;incarnatio christi;editorial_phrase_candidate
+T14.05;incarnation;incarnationis christi;editorial_phrase_candidate
+T08.08;original-sin;peccatum originale;editorial_phrase_candidate
+T08.08;original-sin;peccati originalis;editorial_phrase_candidate
+T08.08;original-sin;peccato originali;editorial_phrase_candidate
+T08.08;original-sin;originale peccatum;editorial_phrase_candidate
+T08.08;original-sin;originalis culpa;editorial_phrase_candidate
+T08.08;original-sin;originali culpa;editorial_phrase_candidate
+T08.08;original-sin;culpa originalis;editorial_phrase_candidate
+T08.08;original-sin;peccatum adae;editorial_phrase_candidate
+T08.08;original-sin;originalis peccati;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratia sanctificans;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratiae sanctificantis;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratiam sanctificantem;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratia sanctificante;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratia habitualis;editorial_phrase_candidate
+T16.07;sanctifying-grace;gratiae habitualis;editorial_phrase_candidate
+T15.05;baptism;sacramentum baptismi;editorial_phrase_candidate
+T15.05;baptism;sacramenti baptismi;editorial_phrase_candidate
+T15.05;baptism;sacramentum baptismatis;editorial_phrase_candidate
+T15.05;confirmation;sacramentum confirmationis;editorial_phrase_candidate
+T15.05;confirmation;sacramenti confirmationis;editorial_phrase_candidate
+T15.05;confirmation;sacramentum chrismatis;editorial_phrase_candidate
+T15.05;eucharist;sancta eucharistia;editorial_phrase_candidate
+T15.05;eucharist;sanctissima eucharistia;editorial_phrase_candidate
+T15.05;eucharist;sacramentum eucharistiae;editorial_phrase_candidate
+T15.05;real-presence;realis praesentia christi;editorial_phrase_candidate
+T15.05;real-presence;praesentia realis christi;editorial_phrase_candidate
+T15.05;real-presence;realem praesentiam christi;editorial_phrase_candidate
+T15.05;real-presence;reali praesentia christi;editorial_phrase_candidate
+T15.05;real-presence;realiter praesens in eucharistia;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;sacramentum paenitentiae;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;sacramentum poenitentiae;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;sacramenti paenitentiae;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;sacramenti poenitentiae;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;absolutio sacramentalis;editorial_phrase_candidate
+T15.05;reconciliation-sacrament;confessio sacramentalis;editorial_phrase_candidate
+T15.05;anointing-sick;unctio infirmorum;editorial_phrase_candidate
+T15.05;anointing-sick;unctionis infirmorum;editorial_phrase_candidate
+T15.05;anointing-sick;unctionem infirmorum;editorial_phrase_candidate
+T15.05;anointing-sick;extrema unctio;editorial_phrase_candidate
+T15.05;anointing-sick;extremae unctionis;editorial_phrase_candidate
+T15.05;anointing-sick;extremam unctionem;editorial_phrase_candidate
+T15.05;holy-orders;sacramentum ordinis;editorial_phrase_candidate
+T15.05;holy-orders;sacramenti ordinis;editorial_phrase_candidate
+T15.05;holy-orders;ordinatio sacerdotalis;editorial_phrase_candidate
+T15.05;holy-orders;ordinationis sacerdotalis;editorial_phrase_candidate
+T15.05;matrimony;sacramentum matrimonii;editorial_phrase_candidate
+T15.05;matrimony;sacramenti matrimonii;editorial_phrase_candidate
+T15.05;matrimony;sacramentum coniugii;editorial_phrase_candidate
+T16.08;resurrection-christ;resurrectio christi;editorial_phrase_candidate
+T16.08;resurrection-christ;resurrectionis christi;editorial_phrase_candidate
+T16.08;resurrection-christ;resurrectionem christi;editorial_phrase_candidate
+T16.08;resurrection-christ;resurrectione christi;editorial_phrase_candidate
+T16.08;resurrection-christ;resurrexit christus;editorial_phrase_candidate
+T16.08;resurrection-christ;christus resurrexit;editorial_phrase_candidate
+T16.08;purgatory;animae in purgatorio;editorial_phrase_candidate
+T16.08;last-judgment;iudicium ultimum;editorial_phrase_candidate
+T16.08;last-judgment;ultimum iudicium;editorial_phrase_candidate
+T16.08;last-judgment;iudicii ultimi;editorial_phrase_candidate
+T16.08;last-judgment;iudicium finale;editorial_phrase_candidate
+T16.08;last-judgment;dies iudicii;editorial_phrase_candidate
+T16.08;last-judgment;die iudicii;editorial_phrase_candidate
+T09.06;communion-saints;communio sanctorum;editorial_phrase_candidate
+T09.06;communion-saints;communionis sanctorum;editorial_phrase_candidate
+T09.06;communion-saints;communionem sanctorum;editorial_phrase_candidate
+T09.06;communion-saints;communione sanctorum;editorial_phrase_candidate
+T14.05;papal-infallibility;infallibilitas pontificis;editorial_phrase_candidate
+T14.05;papal-infallibility;infallibilitas romani pontificis;editorial_phrase_candidate
+T14.05;papal-infallibility;infallibilitas papalis;editorial_phrase_candidate
+T14.05;papal-infallibility;romanus pontifex infallibilis;editorial_phrase_candidate
+T11.05;common-good;bonum commune;editorial_phrase_candidate
+T11.05;common-good;communis boni;editorial_phrase_candidate
+T11.05;common-good;boni communis;editorial_phrase_candidate
+T11.05;common-good;bono communi;editorial_phrase_candidate
+T11.05;common-good;commune bonum;editorial_phrase_candidate
+T11.02;subsidiarity;principium subsidiarietatis;editorial_phrase_candidate
+T11.02;subsidiarity;principium subsidiaritatis;editorial_phrase_candidate
+T09.07;preferential-option-poor;optio praeferentialis pro pauperibus;editorial_phrase_candidate
+T09.07;preferential-option-poor;praeferentialis optio pro pauperibus;editorial_phrase_candidate
